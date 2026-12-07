@@ -1,0 +1,6 @@
+{
+  "name": "CareCover",
+  "description": "Find local healthcare providers accepting your medical insurance plan and network tier, with offline search, large text, and voice navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

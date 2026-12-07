@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">CareCover</string>
+    <string name="nav_providers">Providers</string>
+    <string name="nav_plans">Plans</string>
+    <string name="nav_offline">Offline</string>
+    <string name="nav_accessibility">Display &amp; Voice</string>
+    <string name="hero_title">Find Care Covered Near You</string>
+    <string name="hero_subtitle">Search local doctors, clinics, and hospitals by insurance plan, network tier, and distance — online or offline.</string>
+    <string name="cd_voice_command">Start voice navigation and search</string>
+    <string name="cd_read_aloud">Read results aloud</string>
+    <string name="cd_use_gps">Detect current location</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_illustration">Clinic and insurance shield illustration</string>
+    <string name="cd_offline_illustration">Offline medical insurance card and directory illustration</string>
+    <string name="offline_badge_active">Offline Search Ready</string>
+    <string name="online_badge_active">Live Location &amp; Directory</string>
+    <string name="location_placeholder">Enter city or ZIP (e.g. 94043, Chicago, 10001)</string>
+    <string name="search_providers_placeholder">Search doctor, clinic, specialty, or plan…</string>
+    <string name="search_plans_placeholder">Search carrier, plan name, tier, or code…</string>
+    <string name="permission_location_rationale">CareCover uses approximate location to rank nearby clinics by distance. You can also type any city or ZIP code.</string>
+    <string name="permission_mic_rationale">Microphone access lets you speak search queries and navigation commands hands-free.</string>
+    <string name="no_providers_title">No matching providers found</string>
+    <string name="no_providers_subtitle">Try expanding your network tier filter, switching to All Provider Types, or searching another city or ZIP code.</string>
+    <string name="no_plans_title">No matching insurance plans</string>
+    <string name="no_plans_subtitle">Try searching by carrier name like Blue Cross, Aetna, UnitedHealthcare, Medicare, or plan type like PPO or HMO.</string>
+</resources>
